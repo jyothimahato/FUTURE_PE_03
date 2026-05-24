@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.urbanfixmaintenance.in/blog/mcb-keeps-tripping-summer#article",
+      "headline": "Why Your MCB Keeps Tripping in Summer (And When It's More Than Just the Heat)",
+      "description": "Your MCB tripping repeatedly this Hyderabad summer isn't random. Learn the real electrical causes and when to call a licensed UrbanFix electrician before it turns dangerous.",
+      "image": "https://www.urbanfixmaintenance.in/assets/blog/mcb-tripping-summer-og.jpg",
+      "author": {
+        "@type": "Organization",
+        "name": "UrbanFix Maintenance Co.",
+        "@id": "https://www.urbanfixmaintenance.in/#organization"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "UrbanFix Maintenance Co.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.urbanfixmaintenance.in/assets/logo.png"
+        }
+      },
+      "datePublished": "2025-03-01",
+      "dateModified": "2025-03-01",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.urbanfixmaintenance.in/blog/mcb-keeps-tripping-summer"
+      },
+      "keywords": [
+        "MCB keeps tripping Hyderabad",
+        "circuit breaker tripping summer",
+        "MCB tripping Gachibowli",
+        "electrician Hitech City",
+        "electrical fault Jubilee Hills",
+        "licensed electrician Hyderabad"
+      ],
+      "articleSection": "Electrical Works",
+      "wordCount": "2100",
+      "about": {
+        "@type": "Thing",
+        "name": "Miniature Circuit Breaker (MCB) Faults"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is it dangerous if my MCB keeps tripping every day?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the cause. Daily trips from an overloaded circuit need prompt attention. Trips that reset instantly and repeatedly, or occur alongside burning smells or scorch marks, are emergencies requiring an immediate licensed electrician."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I replace an MCB myself in India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Under the Indian Electricity Rules, 1956, any work on a home's fixed wiring including MCB replacement must be carried out by a licensed electrician."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does MCB replacement cost in Hyderabad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A standard MCB replacement typically costs between ₹300 and ₹800 for the component plus labour. UrbanFix offers a fixed-price diagnosis at ₹499 across all major Hyderabad zones."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my MCB trip at night when the AC is on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "After midnight, grid voltage in many Hyderabad neighbourhoods drops as commercial demand eases. Lower voltage causes your AC compressor to draw higher current, which can push an already-warm MCB past its trip threshold."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does living in a high-rise apartment in Hyderabad affect MCB tripping risk?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. High-density towers in areas like Hitech City often share transformer capacity. During peak load windows, building supply voltage can dip, triggering compressor surge effects across multiple flats simultaneously."
+          }
+        }
+      ]
+    }
+  ]
+}

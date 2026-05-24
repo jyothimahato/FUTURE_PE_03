@@ -1,0 +1,106 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://www.urbanfixmaintenance.in/#organization",
+  "name": "UrbanFix Maintenance Co.",
+  "alternateName": "UrbanFix",
+  "description": "Premium on-demand residential maintenance services in Hyderabad, specialising in emergency plumbing, licensed electrical works, and monsoon waterproofing.",
+  "url": "https://www.urbanfixmaintenance.in",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://www.urbanfixmaintenance.in/assets/logo.png",
+    "width": 200,
+    "height": 60
+  },
+  "image": "https://www.urbanfixmaintenance.in/assets/og-image.jpg",
+  "telephone": "+91-XXXXXXXXXX",
+  "email": "hello@urbanfixmaintenance.in",
+  "priceRange": "₹₹",
+  "currenciesAccepted": "INR",
+  "paymentAccepted": "Cash, UPI, Credit Card, Debit Card, Net Banking",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[Registered Office Address]",
+    "addressLocality": "Hyderabad",
+    "addressRegion": "Telangana",
+    "postalCode": "500XXX",
+    "addressCountry": "IN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "17.4065",
+    "longitude": "78.4772"
+  },
+  "areaServed": [
+    { "@type": "City", "name": "Hyderabad", "sameAs": "https://www.wikidata.org/wiki/Q1361" },
+    { "@type": "Neighborhood", "name": "Gachibowli" },
+    { "@type": "Neighborhood", "name": "Hitech City" },
+    { "@type": "Neighborhood", "name": "Jubilee Hills" },
+    { "@type": "Neighborhood", "name": "Banjara Hills" },
+    { "@type": "Neighborhood", "name": "Kondapur" },
+    { "@type": "Neighborhood", "name": "Kukatpally" },
+    { "@type": "Neighborhood", "name": "Madhapur" },
+    { "@type": "Neighborhood", "name": "Manikonda" },
+    { "@type": "Neighborhood", "name": "Secunderabad" },
+    { "@type": "Neighborhood", "name": "LB Nagar" },
+    { "@type": "Neighborhood", "name": "Uppal" },
+    { "@type": "Neighborhood", "name": "Ameerpet" },
+    { "@type": "Neighborhood", "name": "Begumpet" },
+    { "@type": "Neighborhood", "name": "Somajiguda" },
+    { "@type": "Neighborhood", "name": "KPHB Colony" }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "UrbanFix Residential Maintenance Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Emergency Plumbing",
+          "url": "https://www.urbanfixmaintenance.in/services/emergency-plumbing-booking",
+          "description": "24/7 emergency plumbing repair including burst pipes, blocked drains, and fixture replacement across Hyderabad."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Licensed Electrical Works",
+          "url": "https://www.urbanfixmaintenance.in/services/electrical-inspection-booking",
+          "description": "Certified residential electrical inspections, MCB upgrades, wiring audits, and fault diagnosis across Hyderabad."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Monsoon Waterproofing & Leak Detection",
+          "url": "https://www.urbanfixmaintenance.in/services/waterproofing-terrace",
+          "description": "Professional waterproofing treatment, hidden leak detection, and terrace seepage repair across Hyderabad."
+        }
+      }
+    ]
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "07:00",
+      "closes": "22:00"
+    }
+  ],
+  "sameAs": [
+    "https://www.google.com/maps?cid=[YOUR_GOOGLE_CID]",
+    "https://www.facebook.com/urbanfixmaintenance",
+    "https://www.instagram.com/urbanfixmaintenance",
+    "https://www.justdial.com/[your-listing-url]"
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "240",
+    "bestRating": "5",
+    "worstRating": "1"
+  }
+}
